@@ -1,14 +1,30 @@
 # War 3D
 
-**War 3D v2.0.0-buildy.2** es un juego 3D de bloques para navegador pensado
+**War 3D v2.0.0-buildy.3** es un juego 3D de bloques para navegador pensado
 primero para móvil. La rama War Buildy 2.0 avanza en pasos pequeños y
-verificables: la primera Buildy montó el núcleo de componentes y esta segunda
-añade **sonido procedural real**, **partículas del mismo bloque** y un **menú
-con vista previa 3D del mundo**, sin cambiar el gameplay de Container Update.
+verificables: la primera Buildy montó el núcleo de componentes, la segunda
+añadió **sonido procedural real**, **partículas del mismo bloque** y un **menú
+con vista previa 3D del mundo**, y esta tercera añade **agua que fluye sin
+atravesar bloques** y **texturas nítidas**, sin cambiar el gameplay de
+Container Update.
 
 ## Jugar
 
 **GitHub Pages:** <https://h9k99rpg8n-cloud.github.io/War-3D/>
+
+## War Buildy 2.0.0-03 — Water & Crisp Textures
+
+- El agua ya no atraviesa bloques sólidos: la columna de agua se corta en el
+  primer bloque sólido en vez de unir celdas separadas por un sólido.
+- Flujo lateral acotado: al romper un bloque junto a un lago, el agua puede
+  entrar en una depresión vecina, hasta 7 celdas de distancia
+  (`configuracion.agua.expansionMaxima`).
+- Las texturas de bloques son siempre 16x16 con filtro Nearest y sin mipmaps:
+  el pixel art se ve nítido, también en el estilo Pixelar.
+- Sin cambios en el menú vivo 3D ni en el sonido de la Buildy 02.
+
+Alcance completo en
+[War Buildy 2.0.0-03](docs/WAR_BUILDY_2_0_0_03.md).
 
 ## War Buildy 2.0.0-02 — Sound & Living Menu
 
